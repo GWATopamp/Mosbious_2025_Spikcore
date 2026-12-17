@@ -2,6 +2,8 @@
 
 The Spikcore team has the goal to design a reconfigurable neuromorphic chip, this neuromorphic chip can be used to test codification schemes, control strategies and learn about analogic circuits and spiking neural networks
 
+Comentario de prueba
+
 ## Backghround 
 ### What is MOSbius
 The proven MOSbius platform demonstrates the possibility to reconfigure the internal components of the chip, thus achieving different applications with the same hardware. For example: 2-stage OTA, sigma-delta converter, ring oscillator, etc. [MOSbius project](https://mosbius.org/0_front_matter/intro.html)
@@ -145,3 +147,5 @@ This project includes a reference design to demonstrate the library structure an
 
 This example demonstrates the proper use of the library naming conventions (`core_*` for design libraries, `tb_*` for testbenches) and serves as a starting point for developing your own analog circuits.
 -->
+
+Esperando cambios del equipo
